@@ -16,6 +16,6 @@
   "license": "AGPL-3.0-or-later",
   "devDependencies": {
     "tailwindcss": "^3.2.7",
-    "vitepress": "^0.22.4"
+    "vitepress": "^1.6.4"
   }
 }
